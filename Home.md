@@ -20,5 +20,5 @@ In the following links, you can find information about the use and installation 
 
 * [Install: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Install:-GUI-change-detection-tool)
 
-* Compare two GUI state models
+* [Run: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Run:-GUI-change-detection-tool)
 
