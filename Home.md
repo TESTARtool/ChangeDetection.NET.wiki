@@ -12,6 +12,8 @@ In the following links, you can find information about the use and installation 
 
 * [Install: TESTAR tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Install:-TESTAR-tool)
 
+* [Install: OrientDB for state models](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Install:-OrientDB-for-state-models)
+
 * Infer a GUI state model with the TESTAR tool
 
 ### How to use the GUI change detection tool
