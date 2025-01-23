@@ -18,7 +18,7 @@ In the following links, you can find information about the use and installation 
 
 ### How to use the GUI change detection tool
 
-* Install the GUI change detection tool
+* [Install: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Install:-GUI-change-detection-tool)
 
 * Compare two GUI state models
 
