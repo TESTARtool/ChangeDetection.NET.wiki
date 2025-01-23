@@ -1,0 +1,22 @@
+Welcome to the ChangeDetection.NET wiki 😎
+
+In the following links, you can find information about the use and installation of the GUI change detection tool and the TESTAR tool.
+
+### Overview and ideas
+
+* Overview of the GUI change detection tool
+
+* Overview of the TESTAR tool
+
+### How to infer GUI state models
+
+* Install the TESTAR tool
+
+* Infer a GUI state model with the TESTAR tool
+
+### How to use the GUI change detection tool
+
+* Install the GUI change detection tool
+
+* Compare two GUI state models
+
