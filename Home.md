@@ -4,7 +4,7 @@ In the following links, you can find information about the use and installation 
 
 ### Overview and ideas
 
-* Overview of the GUI change detection tool
+* [Overview: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Overview:-GUI-change-detection-tool)
 
 * Overview of the TESTAR tool
 
