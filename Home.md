@@ -6,7 +6,7 @@ In the following links, you can find information about the use and installation 
 
 * [Overview: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Overview:-GUI-change-detection-tool)
 
-* Overview of the TESTAR tool
+* [Overview: TESTAR tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Overview:-TESTAR-tool)
 
 ### How to infer GUI state models
 
