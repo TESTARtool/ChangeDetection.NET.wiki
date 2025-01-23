@@ -35,3 +35,9 @@ docker run -i -dp 80:80 --name="Testar-UI" change_detection/testar-net-ui
 
 * http://localhost/Login
 * https://app.testarin.net
+
+4. This login page should appear
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/885aa717-4229-4564-a504-f0a56bc63a1f" alt="orientdb-create-db" width="300">
+</div>
