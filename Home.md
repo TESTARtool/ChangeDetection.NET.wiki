@@ -10,7 +10,7 @@ In the following links, you can find information about the use and installation 
 
 ### How to infer GUI state models
 
-* Install the TESTAR tool
+* [Install: TESTAR tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Install:-TESTAR-tool)
 
 * Infer a GUI state model with the TESTAR tool
 
