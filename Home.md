@@ -22,3 +22,5 @@ In the following links, you can find information about the use and installation 
 
 * [Run: GUI change detection tool](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Run:-GUI-change-detection-tool)
 
+* [Exercise: Parabank web application](https://github.com/TESTARtool/ChangeDetection.NET/wiki/Exercise:-Parabank-web-application)
+
